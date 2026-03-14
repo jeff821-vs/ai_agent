@@ -1,0 +1,10 @@
+[project]
+name = "BuildAnAIAgentWithPython"
+version = "0.1.0"
+description = "From Boot.dev Course: Build your own AI agent with Python"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai==1.12.1",
+    "python-dotenv==1.1.0",
+]

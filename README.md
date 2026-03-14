@@ -1,0 +1,3 @@
+A simple Ai Agent created with Python using the Gemini ai model. It can read file content, get file info, execute code, and write new files or overwrite existing files. This can be done in the within the working directory, currently set within the calculator file. This can also be set to any working directory, but should be used cautiously since it does have the ability to overwrite files.
+
+The prompt file can be changed to help guide the agent on how to execute its tasks.
